@@ -1,0 +1,3 @@
+045a8c3caa82db264eef1a1a7a819f4c251c626eb9c590b537eb1ee494ed8fdc  Netwright-Studio-0.9.6-Windows-Setup.exe
+4a3e27cf26689abc7a024af48133f0f9dbcec65d93268db617fccbc01f40f345  Netwright-Studio-0.9.6-macOS.zip
+2bdd051c1dabe7c1e2e3e7cc7139797bdc54fd962d69158d51c8379365959cc7  Netwright-Studio-0.9.6.dmg
