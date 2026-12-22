@@ -15,7 +15,7 @@ key built into it before it opens anything it downloaded, so a file changed here
 | System | File |
 |---|---|
 | Windows 10/11 | [Netwright-Studio-0.9.6-Windows-Setup.exe](https://ahmedalbazzaz1987.github.io/netwright-updates/windows/Netwright-Studio-0.9.6-Windows-Setup.exe) |
-| macOS 14 or later | [Netwright-Studio-0.9.6.dmg](https://ahmedalbazzaz1987.github.io/netwright-updates/mac/Netwright-Studio-0.9.6.dmg) · [zip](https://ahmedalbazzaz1987.github.io/netwright-updates/mac/Netwright-Studio-0.9.6-macOS.zip) |
+| macOS 14 or later | [Netwright-Studio-0.9.7.dmg](https://ahmedalbazzaz1987.github.io/netwright-updates/mac/Netwright-Studio-0.9.7.dmg) · [zip](https://ahmedalbazzaz1987.github.io/netwright-updates/mac/Netwright-Studio-0.9.7-macOS.zip) |
 
 SHA-256 checksums: [SHA256SUMS.txt](SHA256SUMS.txt)
 
