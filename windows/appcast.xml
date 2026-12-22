@@ -3,6 +3,25 @@
   <channel>
     <title>Netwright Studio</title>
     <item>
+      <title>Version 0.9.7</title>
+      <pubDate>Tue, 22 Dec 2026 22:19:06 +0000</pubDate>
+      <sparkle:version>0.9.7</sparkle:version>
+      <sparkle:shortVersionString>0.9.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Netwright Studio 0.9.7: fixes from the Atlas Global Industries enterprise lab test.</p>
+<ul>
+<li>Power On works on large sites (dozens of DHCP clients) and no longer reports a false forwarding loop. Long runs open on their result, and playback stays responsive.</li>
+<li>Hybrid Lab: create the on-premises VPN tunnel from the Site-to-Site VPN tab. Connectivity now checks the Azure return route, and the checklist flags address ranges the tunnel does not cover.</li>
+<li>Identity sync: with password hash sync turned off, the on-premises password no longer signs in to the cloud.</li>
+<li>Azure: route create updates an existing route (new route list and route delete). IP flow verify refuses stopped VMs. Connection troubleshoot names a missing route as the cause.</li>
+<li>Edit: Cut works on the canvas, and Undo after Delete, Duplicate, Cut or Paste undoes the project change.</li>
+<li>Smaller fixes: mistyped IP addresses are rejected, firewall default-allow warning, PCAP file names (including valid names on Windows), the last simulation result is kept when you come back to Network Studio, and the Windows audit log is never overwritten.</li>
+</ul>
+<p>Your projects and settings are kept.</p>
+]]></description>
+      <enclosure url="https://ahmedalbazzaz1987.github.io/netwright-updates/windows/Netwright-Studio-0.9.7-Windows-Setup.exe" length="77327333" type="application/vnd.microsoft.portable-executable" sparkle:edSignature="OSQOmd29kEBZuJqrp7xCAsxlruwoJt8h24Mod2K9O5cPFBGlGiCzRVvo5scKCnbgucbjJ4tTcjmJ7OSq0wgVDg=="/>
+    </item>
+    <item>
       <title>Version 0.9.6</title>
       <pubDate>Mon, 16 Nov 2026 01:56:40 +0000</pubDate>
       <sparkle:version>0.9.6</sparkle:version>
